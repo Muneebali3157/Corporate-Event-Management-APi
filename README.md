@@ -52,7 +52,7 @@ Corporate-Event-Management-API/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/Muneebali3157/Corporate-Event-Management-APi.git
 ```
 
 Navigate to the project directory:
